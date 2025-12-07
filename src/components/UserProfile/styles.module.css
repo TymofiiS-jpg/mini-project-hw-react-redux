@@ -1,0 +1,23 @@
+.container {
+  max-width: 360px;
+  margin: 60px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f5f9ff;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #ff4747;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #d93636;
+}
